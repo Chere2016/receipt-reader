@@ -1,0 +1,13 @@
+# data, models and run outputs are made by the scripts, not shared
+data/
+*.db
+
+# secrets live in environment variables, never in files
+.env
+
+# python and tool leftovers
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/

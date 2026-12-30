@@ -1,0 +1,34 @@
+{
+ "raw photo, psm 6": {
+  "amounts": 0.541,
+  "names": 0.664
+ },
+ "gray, psm 6": {
+  "amounts": 0.558,
+  "names": 0.727
+ },
+ "+ crop, psm 6": {
+  "amounts": 0.553,
+  "names": 0.773
+ },
+ "+ deskew, psm 6": {
+  "amounts": 0.533,
+  "names": 0.736
+ },
+ "+ upscale, psm 6": {
+  "amounts": 0.491,
+  "names": 0.791
+ },
+ "+ threshold, psm 6": {
+  "amounts": 0.495,
+  "names": 0.864
+ },
+ "all steps, psm 4": {
+  "amounts": 0.44,
+  "names": 0.745
+ },
+ "all steps, psm 11": {
+  "amounts": 0.443,
+  "names": 0.95
+ }
+}

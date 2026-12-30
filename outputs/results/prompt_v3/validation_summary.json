@@ -1,0 +1,26 @@
+{
+ "vision": {
+  "f1": 0.8859166011014948,
+  "items_f1": 0.8178137651821863,
+  "totals_f1": 0.9292149292149292,
+  "exact": 0.44,
+  "subtotal_acc": 0.9850746268656716,
+  "subtotal_n": 67,
+  "tax_acc": 0.9361702127659575,
+  "tax_n": 47,
+  "service_acc": 0.8461538461538461,
+  "service_n": 13,
+  "discount_acc": 0.8333333333333334,
+  "discount_n": 6,
+  "total_acc": 0.9795918367346939,
+  "total_n": 98,
+  "cash_acc": 0.96875,
+  "cash_n": 64,
+  "change_acc": 0.984375,
+  "change_n": 64,
+  "card_acc": 1.0,
+  "card_n": 14,
+  "seconds": 4.6659,
+  "errors": 0
+ }
+}

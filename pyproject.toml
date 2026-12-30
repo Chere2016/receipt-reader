@@ -1,0 +1,46 @@
+# basic facts about the project
+[project]
+name = "receipt-reader"
+version = "0.1.0"
+description = "Reads receipt photos into checked JSON: OpenCV + OCR + a local vision-language model, measured field by field on 100 labelled receipts"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # images: cleaning and deskewing (OpenCV), loading (Pillow)
+    "opencv-python-headless>=4.10",
+    "pillow>=11.0",
+    # OCR: Python wrapper around the Tesseract program
+    "pytesseract>=0.3.13",
+    # the local language and vision models
+    "ollama>=0.6",
+    # checking the model's JSON against a schema
+    "pydantic>=2.10",
+    # the web service
+    "fastapi>=0.115",
+    # HTTP client (used by ollama); its timeout error is caught directly
+    "httpx>=0.28",
+    "uvicorn>=0.32",
+    "python-multipart>=0.0.20",
+    # data and evaluation
+    "huggingface-hub>=0.30",
+    "pyarrow>=18.0",
+    "pandas>=2.2",
+    "rapidfuzz>=3.10",
+    "matplotlib>=3.9",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is an app, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
